@@ -8,7 +8,6 @@ namespace TP_MODUL10_103022400016.Controllers
     [Route("api/[controller]")]
     public class FilmController : ControllerBase
     {
-        // Static list (sesuai soal)
         private static List<Film> films = new List<Film>
         {
             new Film { Judul = "Inception", Sutradara = "Christopher Nolan", Tahun = 2010, Genre = "Sci-Fi", Rating = 9.0 },
